@@ -1,0 +1,726 @@
+[
+  {
+    "text": "70°C\n5°C\n60°C\nFive keys \nto safer food\nWHO/SDE/PHE/FOS/01.1\nDistribution: General\nOriginal: English\nDesign: Marilyn Langfeld. Illustration: Janet Petitpierre\nKnowledge = Prevention\nFood Safety\nWorld Health Organization\nCook thoroughly\n✔ Cook food thoroughly, especially meat, poultry, eggs and seafood \n✔ Bring foods like soups and stews to boiling to make sure that they have \nreached 70°C.  For meat and poultry, make sure that juices are clear, not pink.  \nIdeally, use a thermometer\n✔ Reheat cooked food thoroughly \nKeep food at safe temperatures\n✔ Do not leave cooked food at room temperature for more than 2 hours\n✔ Refrigerate promptly all cooked and perishable food (preferably below 5°C)\n✔ Keep cooked food piping hot (more than 60°C) prior to serving",
+    "metadata": {
+      "producer": "Acrobat Distiller 4.05 for Macintosh",
+      "creator": "PyPDF",
+      "creationdate": "D:20010322151901",
+      "moddate": "2001-05-31T16:31:55+02:00",
+      "source": "five-keys-to-safer-food.pdf",
+      "total_pages": 1,
+      "page": 0,
+      "page_label": "1",
+      "start_index": 0
+    }
+  },
+  {
+    "text": "✔ Keep cooked food piping hot (more than 60°C) prior to serving\n✔ Do not store food too long even in the refrigerator\n✔ Do not thaw frozen food at room temperature\nUse safe water and raw materials\n✔ Use safe water or treat it to make it safe \n✔ Select fresh and wholesome foods \n✔ Choose foods processed for safety, such as pasteurized milk\n✔ Wash fruits and vegetables, especially if eaten raw\n✔ Do not use food beyond its expiry date\nKeep clean\n✔ Wash your hands before handling food and often during food preparation\n✔ Wash your hands after going to the toilet \n✔ Wash and sanitize all surfaces and equipment used for food preparation\n✔ Protect kitchen areas and food from insects, pests and other animals \nSeparate raw and cooked\n✔ Separate raw meat, poultry and seafood from other foods",
+    "metadata": {
+      "producer": "Acrobat Distiller 4.05 for Macintosh",
+      "creator": "PyPDF",
+      "creationdate": "D:20010322151901",
+      "moddate": "2001-05-31T16:31:55+02:00",
+      "source": "five-keys-to-safer-food.pdf",
+      "total_pages": 1,
+      "page": 0,
+      "page_label": "1",
+      "start_index": 697
+    }
+  },
+  {
+    "text": "Separate raw and cooked\n✔ Separate raw meat, poultry and seafood from other foods\n✔ Use separate equipment and utensils such as knives and cutting boards for \nhandling raw foods\n✔ Store food in containers to avoid contact between raw and prepared foods\nWhy?\nWhile most microorganisms do not cause \ndisease, dangerous microorganisms \nare widely found in soil, water, animals \nand people. These microorganisms are \ncarried on hands, wiping cloths and \nutensils, especially cutting boards and \nthe slightest contact can transfer them \nto food and cause foodborne diseases.\nWhy?\nMicroorganisms can multiply very \nquickly if food is stored at room \ntemperature. By holding at tempera-\ntures below 5°C or above 60°C, the \ngrowth of microorganisms is slowed \ndown or stopped. Some dangerous",
+    "metadata": {
+      "producer": "Acrobat Distiller 4.05 for Macintosh",
+      "creator": "PyPDF",
+      "creationdate": "D:20010322151901",
+      "moddate": "2001-05-31T16:31:55+02:00",
+      "source": "five-keys-to-safer-food.pdf",
+      "total_pages": 1,
+      "page": 0,
+      "page_label": "1",
+      "start_index": 1407
+    }
+  },
+  {
+    "text": "tures below 5°C or above 60°C, the \ngrowth of microorganisms is slowed \ndown or stopped. Some dangerous \nmicroorganisms still grow below 5°C.\nWhy?\nProper cooking kills almost all dangerous \nmicroorganisms. Studies have shown that \ncooking food to a temp\nerature of 70°C \ncan help ensure it is safe for consumption. \nFoods that require special atte\nntion \ninclude minced meats, rolled roasts, large \njoints of meat and whole poultry.\nWhy?\nRaw materials, including water and ice, \nmay be contaminated with dangerous \nmicroorganisms and chemicals. Toxic \nchemicals may be formed in damaged \nand mouldy foods. Care in selection \nof raw materials and simple measures \nsuch as washing and peeling may \nreduce the risk. \nWhy?\nRaw food, expecially meat, poultry and \nseafood, and their juices, can contain",
+    "metadata": {
+      "producer": "Acrobat Distiller 4.05 for Macintosh",
+      "creator": "PyPDF",
+      "creationdate": "D:20010322151901",
+      "moddate": "2001-05-31T16:31:55+02:00",
+      "source": "five-keys-to-safer-food.pdf",
+      "total_pages": 1,
+      "page": 0,
+      "page_label": "1",
+      "start_index": 2087
+    }
+  },
+  {
+    "text": "reduce the risk. \nWhy?\nRaw food, expecially meat, poultry and \nseafood, and their juices, can contain \ndangerous microorganisms which may \nbe transferred onto other foods during \nfood preparation and storage. \n70°C\nDanger \nzone!\n5keys-ID-eng 3/22/01, 3:18 PM1",
+    "metadata": {
+      "producer": "Acrobat Distiller 4.05 for Macintosh",
+      "creator": "PyPDF",
+      "creationdate": "D:20010322151901",
+      "moddate": "2001-05-31T16:31:55+02:00",
+      "source": "five-keys-to-safer-food.pdf",
+      "total_pages": 1,
+      "page": 0,
+      "page_label": "1",
+      "start_index": 2783
+    }
+  },
+  {
+    "text": "Leftover Lens AI | Project Knowledge Guide Page 1\nLEFTOVER LENS AI\nProject Knowledge Base & AI Assistant Reference Guide\nA structured reference for the project's purpose, dataset, machine-learning workflow, application\narchitecture, RAG assistant, testing, and likely viva/demo questions.\nPrepared for: Leftover Lens AI project team\nPurpose: Use as a knowledge document in the project's RAG/FAISS knowledge base so the local\nAI assistant can answer questions about the project and food-waste management.\nSource transparency: project-specific details below are based on the project information shared in the\nconversation. General food-waste and technology explanations are attributed to the public references listed at the",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 0,
+      "page_label": "1",
+      "start_index": 0
+    }
+  },
+  {
+    "text": "conversation. General food-waste and technology explanations are attributed to the public references listed at the\nend. Items marked “verify in project files” must be checked against the actual repository before presenting them as\nconfirmed.",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 0,
+      "page_label": "1",
+      "start_index": 607
+    }
+  },
+  {
+    "text": "Leftover Lens AI | Project Knowledge Guide Page 2\n1. Project Overview\nLeftover Lens AI is a food-waste analysis and prediction application. Its intended workflow is to use historical kitchen/meal\ndata to estimate food waste, display patterns in a dashboard, and provide a question-answering assistant grounded in\nreference documents and project documentation.\nMain goals:\n Predict the amount of food waste from relevant meal, kitchen, calendar, and historical inputs.\n Explore patterns and relationships in the dataset through charts and summary metrics.\n Answer food-waste and food-management questions using retrieved reference documents.\n Explain the project's own dataset, model workflow, technologies, and architecture.\nImportant distinction",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 1,
+      "page_label": "2",
+      "start_index": 0
+    }
+  },
+  {
+    "text": " Explain the project's own dataset, model workflow, technologies, and architecture.\nImportant distinction\nThe ML prediction feature and the RAG AI Assistant are different modules. The ML model predicts a numeric target from\nstructured inputs. The RAG assistant retrieves text from documents and asks the local language model to formulate an\nanswer based on that retrieved context.\n2. Technology Stack\nComponent Technology Role\nProgramming / data Python, Pandas, NumPy Data loading, cleaning, transformation, and analysis.\nCharts / EDA Matplotlib, Seaborn, Recharts Exploratory plots and interactive frontend charts.\nMachine learning scikit-learn Preprocessing, model training, evaluation, and prediction.\nBackend API FastAPI + Uvicorn Exposes prediction and AI chat endpoints.",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 1,
+      "page_label": "2",
+      "start_index": 644
+    }
+  },
+  {
+    "text": "Backend API FastAPI + Uvicorn Exposes prediction and AI chat endpoints.\nFrontend React + Vite User interface and dashboard.\nRAG framework LangChain Document retrieval and prompt/model orchestration.\nVector database FAISS Similarity search over embedded document chunks.\nLocal LLM Ollama + llama3.2:1b Generates answers locally.\nEmbeddings Ollama + nomic-embed-text Converts text chunks and questions into vectors.\nContainerization Docker / Docker Compose Reproducible packaging and local service setup; verify configuration.\nVersion control Git + GitHub Tracks source code and project changes.\n3. Dataset Understanding\nThe dataset schema previously shared for the project included these training columns. The target column was\nfood_waste_kg; the test data did not contain that target.",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 1,
+      "page_label": "2",
+      "start_index": 1350
+    }
+  },
+  {
+    "text": "food_waste_kg; the test data did not contain that target.\nColumn Meaning / likely role\nID Record identifier; normally not a predictive signal.\ndate Date of the record; can be transformed into calendar features.\nmeals_served Number of meals served.\nkitchen_staff Number of kitchen staff.\ntemperature_C Temperature in degrees Celsius.\nhumidity_percent Humidity percentage.",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 1,
+      "page_label": "2",
+      "start_index": 2077
+    }
+  },
+  {
+    "text": "Leftover Lens AI | Project Knowledge Guide Page 3\nColumn Meaning / likely role\nday_of_week Day name or day category.\nspecial_event Indicator for a special event.\npast_waste_kg Previously recorded food waste.\nstaff_experience Staff experience feature; missing values were reported.\nwaste_category Food/waste category.\nfood_waste_kg Target value to predict.\nData-quality note\nThe previously shared missing-value summary reported 164 missing values in staff_experience in both train and test, while\nthe other listed columns had no missing values. Confirm this against the current CSV files before quoting it in a\npresentation.\nPotential preprocessing topics to explain\n Inspect data types, duplicate rows, missing values, and unusual values.\n Separate features from the target column food_waste_kg.",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 2,
+      "page_label": "3",
+      "start_index": 0
+    }
+  },
+  {
+    "text": " Separate features from the target column food_waste_kg.\n Transform date into useful calendar features if the training pipeline uses them.\n Impute missing staff_experience values using the method actually implemented in the notebook.\n Encode categorical variables and scale numeric variables only as required by the chosen preprocessing pipeline.\n Avoid using ID as a predictive feature unless there is a documented reason.",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 2,
+      "page_label": "3",
+      "start_index": 740
+    }
+  },
+  {
+    "text": "Leftover Lens AI | Project Knowledge Guide Page 4\n4. Machine-Learning Workflow\n1 Dataset inspection: load the train/test/submission files and inspect dimensions, columns, data types, and sample\nrecords.\n2 Data cleaning: check missing values, duplicates, invalid values, and data consistency.\n3 Exploratory data analysis: study target distribution and relationships between food_waste_kg and other variables.\n4 Feature engineering: prepare useful features such as date components if implemented.\n5 Preprocessing: apply the same fitted transformations to training and prediction inputs.\n6 Model training: train candidate regression algorithms and compare them using a validation strategy.\n7 Model evaluation: report suitable regression metrics such as MAE, RMSE, and R² from the actual saved results.",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 3,
+      "page_label": "4",
+      "start_index": 0
+    }
+  },
+  {
+    "text": "7 Model evaluation: report suitable regression metrics such as MAE, RMSE, and R² from the actual saved results.\n8 Model saving: save the selected estimator and preprocessing object for backend use.\n9 Prediction: receive form values from React, validate them in FastAPI, transform them with the saved preprocessor, and\ncall the trained model.\nModel details that must be confirmed\nThe project archive review previously indicated a Random Forest result around R² = 0.919. Treat this as provisional until the\nexact evaluation output is checked. The final model name, algorithm settings, train/validation split, MAE, RMSE, and R²\nmust be copied from the actual notebook output or evaluation file. Do not claim that a specific model is the final deployed",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 3,
+      "page_label": "4",
+      "start_index": 687
+    }
+  },
+  {
+    "text": "model until the saved model artifact and backend loader confirm it.\nRegression metrics in simple words\n MAE: average absolute difference between actual and predicted food-waste values. Lower is better.\n RMSE: square root of average squared prediction error; larger errors receive more penalty. Lower is better.\n R²: indicates how much target variation is explained by the model relative to a baseline. A value closer to 1 is generally\nbetter, but it must be interpreted with validation design and data quality.\n5. Application Architecture\nLayer What happens\nReact frontend User opens dashboard pages, enters prediction inputs, or asks the AI Assistant a question.\nFastAPI backend Receives HTTP requests, validates data, calls the relevant service, and returns JSON.",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 3,
+      "page_label": "4",
+      "start_index": 1436
+    }
+  },
+  {
+    "text": "FastAPI backend Receives HTTP requests, validates data, calls the relevant service, and returns JSON.\nML service Loads the trained model and preprocessor and returns a food_waste_kg estimate.\nRAG service Searches relevant chunks in FAISS, builds a grounded prompt, calls Ollama, and returns answer plus sources.\nOllama service Runs the local language model and embedding model on the user's computer.\nLocal development services\n Frontend: Vite development server; use the exact localhost URL printed by npm run dev.\n Backend: Uvicorn serving FastAPI, commonly at http://127.0.0.1:8000.\n Ollama: local API commonly at http://127.0.0.1:11434.\n The frontend API base URL, CORS origins, endpoint paths, and Ollama base URL must agree with the actual code.\n6. RAG Knowledge Assistant",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 3,
+      "page_label": "4",
+      "start_index": 2103
+    }
+  },
+  {
+    "text": "6. RAG Knowledge Assistant\nRAG means Retrieval-Augmented Generation. Instead of relying only on the language model's internal knowledge, the\napplication first searches its document collection for relevant text and then gives the retrieved context to the model.\n1 Load project PDFs and project documentation.",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 3,
+      "page_label": "4",
+      "start_index": 2859
+    }
+  },
+  {
+    "text": "Leftover Lens AI | Project Knowledge Guide Page 5\n2 Split documents into smaller chunks, preserving metadata such as source filename and page where available.\n3 Use nomic-embed-text through Ollama to create vector embeddings.\n4 Store the vectors and text chunks in FAISS.\n5 When a user asks a question, embed the question and retrieve the most relevant chunks.\n6 Build a prompt containing the question and retrieved context.\n7 Send the formatted prompt to llama3.2:1b through ChatOllama.\n8 Return the answer and deduplicated source filenames/page numbers to React.\nWhy the assistant may say the answer is not in the documents\nThe current grounding instruction tells the model to answer only from retrieved context. If the documents do not discuss the",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 4,
+      "page_label": "5",
+      "start_index": 0
+    }
+  },
+  {
+    "text": "requested topic, or retrieval returns irrelevant chunks, the model should say the documents do not contain enough\ninformation. Improve this by adding relevant trusted sources, rebuilding the FAISS index, and checking chunking/retrieval.\nDo not instruct the model to invent citations or pretend a source supports an answer.\nProject knowledge should include\n Project purpose, modules, folder structure, and user workflow.\n Dataset filename, row counts, column definitions, target column, and cleaning decisions.\n Notebook workflow and the exact outputs/decisions from each notebook.\n Actual selected model, hyperparameters, metrics, and saved artifact filenames.\n Backend endpoint names and request/response examples.\n Frontend pages and what each page displays.",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 4,
+      "page_label": "5",
+      "start_index": 751
+    }
+  },
+  {
+    "text": " Backend endpoint names and request/response examples.\n Frontend pages and what each page displays.\n Ollama model names, embedding model, FAISS index location, and source-document list.\n Known limitations, testing status, and future improvements.",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 4,
+      "page_label": "5",
+      "start_index": 1416
+    }
+  },
+  {
+    "text": "Leftover Lens AI | Project Knowledge Guide Page 6\n7. Likely Viva / Demo Questions and Answers\nQ. What is Leftover Lens AI?\nA. It is a food-waste analysis and prediction application. It combines a machine-learning prediction module, a dashboard, and a\ndocument-grounded AI assistant.\nQ. What problem does the project address?\nA. It aims to help kitchens understand food-waste patterns and estimate waste from historical operational data, supporting more\ninformed planning.\nQ. What is the target variable?\nA. The dataset schema shared for this project identifies food_waste_kg as the target variable.\nQ. Is this classification or regression?\nA. Predicting a continuous quantity in kilograms is a regression task.\nQ. Why is past_waste_kg useful?",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 5,
+      "page_label": "6",
+      "start_index": 0
+    }
+  },
+  {
+    "text": "A. Predicting a continuous quantity in kilograms is a regression task.\nQ. Why is past_waste_kg useful?\nA. Past waste may contain information about recurring patterns. Its usefulness should be checked through validation and\nfeature analysis.\nQ. Why do we inspect missing values?\nA. Missing values can affect preprocessing and model training. We need to understand where they occur and apply a consistent\nstrategy.\nQ. What is feature engineering?\nA. It means creating or transforming input variables to make useful patterns easier for a model to learn, such as extracting year,\nmonth, or weekday from a date.\nQ. What is the role of scikit-learn?\nA. It provides tools for preprocessing, training, evaluating, and saving machine-learning models.\nQ. What does FastAPI do?",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 5,
+      "page_label": "6",
+      "start_index": 640
+    }
+  },
+  {
+    "text": "Q. What does FastAPI do?\nA. FastAPI exposes backend functionality through HTTP endpoints so the React frontend can request predictions and AI\nanswers.\nQ. Why use React?\nA. React builds the interactive user interface, while Vite provides the development and build tooling.\nQ. What is RAG?\nA. Retrieval-Augmented Generation retrieves relevant document passages and supplies them to a language model so the\nanswer can be grounded in those passages.\nQ. What is FAISS used for?\nA. FAISS stores/searches vector representations so the application can retrieve text chunks similar to a user's question.\nQ. What is an embedding?\nA. An embedding is a numerical vector representation of text that helps compare semantic similarity.\nQ. Why use nomic-embed-text?",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 5,
+      "page_label": "6",
+      "start_index": 1382
+    }
+  },
+  {
+    "text": "Q. Why use nomic-embed-text?\nA. It is the embedding model configured in this project to encode document chunks and questions for vector retrieval.\nQ. What does llama3.2:1b do?\nA. It is the local Ollama chat model configured to generate the assistant's answer from the retrieved context.\nQ. Why keep source names and pages?\nA. They let the user trace an answer back to the document passages used by retrieval.\nQ. Why might RAG return no useful answer?\nA. The knowledge base may lack the topic, chunks may be poorly formed, retrieval may select irrelevant passages, or the index\nmay be outdated.",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 5,
+      "page_label": "6",
+      "start_index": 2103
+    }
+  },
+  {
+    "text": "Leftover Lens AI | Project Knowledge Guide Page 7\nQ. Does the AI Assistant make the numeric food-waste prediction?\nA. No. That is the ML prediction module. The RAG assistant answers questions from its knowledge base.\nQ. How does the prediction flow work?\nA. React sends form values to FastAPI; the backend applies the saved preprocessing object, calls the trained regression model,\nand returns the predicted value.\nQ. What should be tested before deployment?\nA. Backend health and endpoints, prediction input schema, model artifact loading, RAG retrieval, Ollama availability, source\ndisplay, frontend API connectivity, CORS, and all dashboard pages.\n8. Food-Waste Reference Notes",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 6,
+      "page_label": "7",
+      "start_index": 0
+    }
+  },
+  {
+    "text": "display, frontend API connectivity, CORS, and all dashboard pages.\n8. Food-Waste Reference Notes\nThese are general educational notes for the assistant. They are not a substitute for local food-safety rules or official\nguidance. For safety-critical storage temperatures and time limits, the assistant should quote the relevant official source and\njurisdiction.\nPractical reduction approaches\n Measure and categorize waste to identify where and why it occurs.\n Improve demand forecasting and production planning using historical demand, calendar effects, and event information.\n Use appropriate portion planning and allow operational feedback to improve future preparation.\n Apply stock rotation and clear date labelling under the applicable food-safety system.",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 6,
+      "page_label": "7",
+      "start_index": 584
+    }
+  },
+  {
+    "text": " Apply stock rotation and clear date labelling under the applicable food-safety system.\n Store ingredients under conditions recommended by authoritative food-safety guidance.\n Track preparation waste, spoilage, overproduction, and plate waste separately where feasible.\n Review purchasing, menu design, batch sizes, and leftover handling regularly.\n Donate or redistribute suitable surplus only when permitted and when safe handling requirements are met.\nFood safety caution\nNever advise a user to taste questionable food to determine whether it is safe. Do not guess storage temperatures or time\nlimits. Ask for the country/jurisdiction when rules may differ, and prioritize official food-safety agencies.\n9. Project Testing Checklist",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 6,
+      "page_label": "7",
+      "start_index": 1259
+    }
+  },
+  {
+    "text": "9. Project Testing Checklist\n Frontend starts and every dashboard page renders without console errors.\n Backend starts and health endpoint responds.\n Frontend API base URL points to the correct backend address.\n CORS allows the actual frontend origin.\n Prediction request fields match the backend schema and the model's expected feature names.\n The model and preprocessor files load from the correct paths.\n Prediction returns a numeric result with the correct unit.\n Ollama is running and both required local models are available.\n FAISS index loads and was built with the same embedding model used at query time.\n AI Assistant returns an answer grounded in retrieved context.\n Source filenames and page numbers are returned correctly.",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 6,
+      "page_label": "7",
+      "start_index": 1971
+    }
+  },
+  {
+    "text": " Source filenames and page numbers are returned correctly.\n Questions about project details retrieve the project knowledge document.\n Unanswerable questions receive a transparent insufficient-context response.\n README, screenshots, report, GitHub repository, and deployment settings are updated.",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 6,
+      "page_label": "7",
+      "start_index": 2659
+    }
+  },
+  {
+    "text": "Leftover Lens AI | Project Knowledge Guide Page 8\n10. Source Register and Attribution\nProject-specific source\nThe project name, intended features, stack, dataset column names, target column, reported missing-value summary,\nnotebook workflow, and local Ollama model names in this guide are based on details previously supplied by the project\nowner in the ChatGPT project conversation and review of the uploaded project archive. These are not claims sourced from\nthe public websites below. Exact model metrics and final deployed artifact names require verification from the repository.\nPublic technical references\nSource What it supports URL\nFAO — Food Loss and Food Waste Background on food loss/waste and reduction context. https://www.fao.org/food-loss-and-food-waste/en/",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 7,
+      "page_label": "8",
+      "start_index": 0
+    }
+  },
+  {
+    "text": "US EPA — Preventing Wasted FoodPractical prevention approaches and food-waste hierarchy.https://www.epa.gov/recycle/preventing-wasted-food-home\nUSDA Food Safety and Inspection ServiceOfficial consumer food-safety and leftover guidance; check current page for exact limits.https://www.fsis.usda.gov/food-safety\nscikit-learn User Guide Preprocessing, supervised learning, model evaluation. https://scikit-learn.org/stable/user_guide.html\nFastAPI Documentation API framework and endpoint behavior. https://fastapi.tiangolo.com/\nReact Documentation React components and frontend concepts. https://react.dev/learn\nVite Documentation Frontend development server and build tooling. https://vite.dev/guide/",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 7,
+      "page_label": "8",
+      "start_index": 773
+    }
+  },
+  {
+    "text": "Vite Documentation Frontend development server and build tooling. https://vite.dev/guide/\nLangChain Documentation Prompt templates, model invocation, and retrieval workflows.https://python.langchain.com/docs/\nFAISS Documentation / GitHub Similarity search and vector indexing. https://github.com/facebookresearch/faiss\nOllama Documentation Local model execution and API usage. https://docs.ollama.com/\nnomic-embed-text model card Embedding model overview and intended use. https://ollama.com/library/nomic-embed-text\nCitation and source-use rule for the AI Assistant\nFor general food-waste advice, answer from retrieved reference passages and show the actual source filename/page. For",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 7,
+      "page_label": "8",
+      "start_index": 1382
+    }
+  },
+  {
+    "text": "For general food-waste advice, answer from retrieved reference passages and show the actual source filename/page. For\nproject questions, retrieve the project documentation and clearly label it as “Project documentation”. Never fabricate page\nnumbers, URLs, research findings, or model metrics. If retrieval finds no support, say so and identify what source material is\nmissing.\n11. Items to Verify Before Treating This Guide as Final\n Exact selected estimator name and whether it is the same model loaded by backend/app/ml.py.\n Exact model evaluation values (MAE, RMSE, R²) and evaluation split details.\n Exact train/test row counts and current dataset filenames.\n Exact feature list expected by the saved preprocessor and prediction API.",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 7,
+      "page_label": "8",
+      "start_index": 1949
+    }
+  },
+  {
+    "text": " Exact feature list expected by the saved preprocessor and prediction API.\n Exact backend endpoint request/response schemas and current frontend API base URL.\n Actual PDF titles and pages present in rag/documents and indexed in FAISS.\n Whether Docker and deployment have been successfully tested; this guide does not claim they are complete.\nEnd of guide — update this document whenever the implementation, model, dataset, or source collection changes.",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "(unspecified)",
+      "creationdate": "2026-12-30T10:19:36+00:00",
+      "author": "OpenAI",
+      "keywords": "",
+      "moddate": "2026-12-30T10:19:36+00:00",
+      "subject": "(unspecified)",
+      "title": "Leftover Lens AI Project Knowledge Guide",
+      "trapped": "/False",
+      "source": "Leftover_Lens_AI_Project_Knowledge_Guide.pdf",
+      "total_pages": 8,
+      "page": 7,
+      "page_label": "8",
+      "start_index": 2616
+    }
+  },
+  {
+    "text": "The importance of food safety\nEach year, one in ten people fall ill \nfrom eating unsafe food. Unsafe \nfood particularly affects the most \nvulnerable groups: pregnant women, \nchildren under five, elderly and people \nwith compromised immune systems. \nConsumers can make a difference \nby preventing foodborne diseases, \nkeeping informed and promoting food \nsafety. By making safe and healthy \ndietary choices and practising safe \nfood handling at home, you help \nreduce the global burden of disease \nand support sustainable food systems.\nWHO's Five Keys to Safer Food were \ncreated by a group of international \nscientists to empower all consumers \nworldwide with a simple and \napplicable set of actions to prevent \nfoodborne diseases: keep clean, \nseparate raw and cooked, cook",
+    "metadata": {
+      "producer": "Adobe PDF Library 16.0.3",
+      "creator": "Adobe InDesign 17.0 (Macintosh)",
+      "creationdate": "2022-05-19T11:10:54+02:00",
+      "moddate": "2022-06-02T14:46:41+02:00",
+      "source": "WHO-HEP-NFS-AFS-2022.2-eng.pdf",
+      "total_pages": 2,
+      "page": 0,
+      "page_label": "1",
+      "start_index": 0
+    }
+  },
+  {
+    "text": "applicable set of actions to prevent \nfoodborne diseases: keep clean, \nseparate raw and cooked, cook \nthoroughly, keep food at safe \ntemperatures and use safe water \nand raw materials. Most foodborne \ndiseases are preventable with proper \nfood handling. You and your family \ncan make a difference!\nFood safety  \nis everyone’s business \nat home",
+    "metadata": {
+      "producer": "Adobe PDF Library 16.0.3",
+      "creator": "Adobe InDesign 17.0 (Macintosh)",
+      "creationdate": "2022-05-19T11:10:54+02:00",
+      "moddate": "2022-06-02T14:46:41+02:00",
+      "source": "WHO-HEP-NFS-AFS-2022.2-eng.pdf",
+      "total_pages": 2,
+      "page": 0,
+      "page_label": "1",
+      "start_index": 674
+    }
+  },
+  {
+    "text": "Keep clean. Wash your hands with soap \nand clean water before handling food and \noften while preparing food. Germs are easily \ntransferred from hands to food during meal \npreparation and consumption. Food contact \nsurfaces must be cleaned and sanitized \nafter each use.\nSeparate raw and cooked. Raw meat, \npoultry, seafood and eggs can spread \nillness-causing bacteria to ready-to-eat \nfoods. Cutting boards or utensils used \nwith raw meats must never be re-used for \nready-to-eat foods like fruits and vegetables \nwithout first thoroughly cleaning and \nsanitizing them. Another way to avoid  \ncross-contamination is by using dedicated \n(e.g. colour coded) cutting boards for \ndifferent foods.\nCook thoroughly. Check that the core \ntemperature of the cooked dish or food",
+    "metadata": {
+      "producer": "Adobe PDF Library 16.0.3",
+      "creator": "Adobe InDesign 17.0 (Macintosh)",
+      "creationdate": "2022-05-19T11:10:54+02:00",
+      "moddate": "2022-06-02T14:46:41+02:00",
+      "source": "WHO-HEP-NFS-AFS-2022.2-eng.pdf",
+      "total_pages": 2,
+      "page": 1,
+      "page_label": "2",
+      "start_index": 0
+    }
+  },
+  {
+    "text": "different foods.\nCook thoroughly. Check that the core \ntemperature of the cooked dish or food \nreaches at least 70°C, especially meat, \npoultry, eggs and seafood. When you use \nthe food thermometer, make sure you \nplace it in the centre of the thickest part of \nthe food. Make sure it is not touching the \nside of the container, and make sure the \nthermometer is cleaned between each use. \nIf you don't have a thermometer, make \nsure the food is well cooked through colour \nchange, tenderness or other aspects.\nKeep food at safe temperatures. Bacteria \nthat cause food poisoning multiply quickest \nin the temperature “danger zone” – \nbetween 5°C and 60°C. Therefore, keep \nfood below 5°C and above 60°C. Chill food \npromptly and properly. \nAvoid confusion and ensure freshness",
+    "metadata": {
+      "producer": "Adobe PDF Library 16.0.3",
+      "creator": "Adobe InDesign 17.0 (Macintosh)",
+      "creationdate": "2022-05-19T11:10:54+02:00",
+      "moddate": "2022-06-02T14:46:41+02:00",
+      "source": "WHO-HEP-NFS-AFS-2022.2-eng.pdf",
+      "total_pages": 2,
+      "page": 1,
+      "page_label": "2",
+      "start_index": 677
+    }
+  },
+  {
+    "text": "food below 5°C and above 60°C. Chill food \npromptly and properly. \nAvoid confusion and ensure freshness \nof food by labelling and dating stored \ningredients and prepared foods. Any food \nitem not stored in its original packaging \nmust be labelled.\nUse safe water and raw materials. Wash \nyour fruits and vegetable with clean water \nbefore eating them.\nUse clean utensils and disinfect surfaces \nand cleaning material. To make a sanitizing \nsolution, mix 5 ml of household bleach in \n750 ml of water. Alternatively, you can use \nboiling water to sanitize utensils.\nFood safety is everyone’s business at home\nWhat are the benefits of food safety for families?\nHow to achieve food safety at home\nImproved child growth and \ndevelopment;\nIncreased school attendance and work \nproductivity in adult life;",
+    "metadata": {
+      "producer": "Adobe PDF Library 16.0.3",
+      "creator": "Adobe InDesign 17.0 (Macintosh)",
+      "creationdate": "2022-05-19T11:10:54+02:00",
+      "moddate": "2022-06-02T14:46:41+02:00",
+      "source": "WHO-HEP-NFS-AFS-2022.2-eng.pdf",
+      "total_pages": 2,
+      "page": 1,
+      "page_label": "2",
+      "start_index": 1350
+    }
+  },
+  {
+    "text": "Improved child growth and \ndevelopment;\nIncreased school attendance and work \nproductivity in adult life;\nReduced medical expenses;\nIncreased work attendance and \nearning potential for adults and lower \ncosts for care of sick; \nImproved uptake of nutrients from \nfood, promoting long-term health.\nFeed your curiosity and learn more \nabout food safety every year for \nWorld Food Safety Day (7 June). \nYou can share insights and help others \ndiscover ways to keep their food safe. \nSome rights reserved. This work is available \nunder a CC BY-NC-SA 3.0 IGO licence CC0039EN/1/05.22\nWHO/HEP/NFS/AFS/2022.2\n© FAO and WHO, 2022",
+    "metadata": {
+      "producer": "Adobe PDF Library 16.0.3",
+      "creator": "Adobe InDesign 17.0 (Macintosh)",
+      "creationdate": "2022-05-19T11:10:54+02:00",
+      "moddate": "2022-06-02T14:46:41+02:00",
+      "source": "WHO-HEP-NFS-AFS-2022.2-eng.pdf",
+      "total_pages": 2,
+      "page": 1,
+      "page_label": "2",
+      "start_index": 2043
+    }
+  }
+]
