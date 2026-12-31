@@ -1,0 +1,712 @@
+{
+  "records": 911,
+  "avgWaste": 44.84,
+  "totalWaste": 40851.69,
+  "avgMeals": 375.4,
+  "monthly": [
+    {
+      "month": "2023-10",
+      "food_waste_kg": 53.78,
+      "meals_served": 12514
+    },
+    {
+      "month": "2023-11",
+      "food_waste_kg": 43.76,
+      "meals_served": 8746
+    },
+    {
+      "month": "2023-12",
+      "food_waste_kg": 49.77,
+      "meals_served": 11577
+    },
+    {
+      "month": "2024-01",
+      "food_waste_kg": 47.26,
+      "meals_served": 11640
+    },
+    {
+      "month": "2024-02",
+      "food_waste_kg": 45.73,
+      "meals_served": 8429
+    },
+    {
+      "month": "2024-03",
+      "food_waste_kg": 44.96,
+      "meals_served": 12606
+    },
+    {
+      "month": "2024-04",
+      "food_waste_kg": 44.76,
+      "meals_served": 8501
+    },
+    {
+      "month": "2024-05",
+      "food_waste_kg": 42.87,
+      "meals_served": 9956
+    },
+    {
+      "month": "2024-06",
+      "food_waste_kg": 44.89,
+      "meals_served": 10754
+    },
+    {
+      "month": "2024-07",
+      "food_waste_kg": 40.23,
+      "meals_served": 6900
+    },
+    {
+      "month": "2024-08",
+      "food_waste_kg": 44.14,
+      "meals_served": 10446
+    },
+    {
+      "month": "2024-09",
+      "food_waste_kg": 43.61,
+      "meals_served": 9210
+    }
+  ],
+  "categories": [
+    {
+      "category_label": "Dairy",
+      "food_waste_kg": 43.56,
+      "records": 180
+    },
+    {
+      "category_label": "Grains",
+      "food_waste_kg": 42.0,
+      "records": 176
+    },
+    {
+      "category_label": "Meat",
+      "food_waste_kg": 46.3,
+      "records": 379
+    },
+    {
+      "category_label": "Vegetables",
+      "food_waste_kg": 45.85,
+      "records": 176
+    }
+  ],
+  "modelResults": [
+    {
+      "Model": "Random Forest",
+      "MAE": 4.5742,
+      "RMSE": 6.4601,
+      "R2": 0.9185
+    },
+    {
+      "Model": "Extra Trees",
+      "MAE": 4.6759,
+      "RMSE": 7.995,
+      "R2": 0.8752
+    },
+    {
+      "Model": "Dummy Baseline",
+      "MAE": 12.375,
+      "RMSE": 22.8675,
+      "R2": -0.0206
+    }
+  ],
+  "scatter": [
+    {
+      "meals_served": 185,
+      "food_waste_kg": 23.26,
+      "temperature_C": 26.86,
+      "humidity_percent": 33.13
+    },
+    {
+      "meals_served": 411,
+      "food_waste_kg": 35.16,
+      "temperature_C": 30.03,
+      "humidity_percent": 35.89
+    },
+    {
+      "meals_served": 491,
+      "food_waste_kg": 50.23,
+      "temperature_C": 23.64,
+      "humidity_percent": 61.35
+    },
+    {
+      "meals_served": 125,
+      "food_waste_kg": 32.54,
+      "temperature_C": 34.71,
+      "humidity_percent": 51.29
+    },
+    {
+      "meals_served": 485,
+      "food_waste_kg": 35.69,
+      "temperature_C": 16.39,
+      "humidity_percent": 58.7
+    },
+    {
+      "meals_served": 168,
+      "food_waste_kg": 35.33,
+      "temperature_C": 15.3,
+      "humidity_percent": 35.12
+    },
+    {
+      "meals_served": 151,
+      "food_waste_kg": 35.92,
+      "temperature_C": 11.02,
+      "humidity_percent": 85.77
+    },
+    {
+      "meals_served": 257,
+      "food_waste_kg": 34.94,
+      "temperature_C": 31.18,
+      "humidity_percent": 66.13
+    },
+    {
+      "meals_served": 227,
+      "food_waste_kg": 36.32,
+      "temperature_C": 16.36,
+      "humidity_percent": 89.69
+    },
+    {
+      "meals_served": 409,
+      "food_waste_kg": 43.59,
+      "temperature_C": 31.72,
+      "humidity_percent": 70.85
+    },
+    {
+      "meals_served": 150,
+      "food_waste_kg": 47.44,
+      "temperature_C": -10.0,
+      "humidity_percent": 86.38
+    },
+    {
+      "meals_served": 329,
+      "food_waste_kg": 53.22,
+      "temperature_C": 12.85,
+      "humidity_percent": 83.68
+    },
+    {
+      "meals_served": 447,
+      "food_waste_kg": 47.26,
+      "temperature_C": 12.65,
+      "humidity_percent": 45.32
+    },
+    {
+      "meals_served": 464,
+      "food_waste_kg": 47.2,
+      "temperature_C": 14.34,
+      "humidity_percent": 81.03
+    },
+    {
+      "meals_served": 121,
+      "food_waste_kg": 21.77,
+      "temperature_C": 16.91,
+      "humidity_percent": 69.9
+    },
+    {
+      "meals_served": 301,
+      "food_waste_kg": 45.18,
+      "temperature_C": 13.98,
+      "humidity_percent": 61.88
+    },
+    {
+      "meals_served": 1070,
+      "food_waste_kg": 146.55,
+      "temperature_C": 10.73,
+      "humidity_percent": 45.17
+    },
+    {
+      "meals_served": 430,
+      "food_waste_kg": 34.96,
+      "temperature_C": 12.1,
+      "humidity_percent": 48.9
+    },
+    {
+      "meals_served": 324,
+      "food_waste_kg": 60.63,
+      "temperature_C": 22.62,
+      "humidity_percent": 65.92
+    },
+    {
+      "meals_served": 445,
+      "food_waste_kg": 55.65,
+      "temperature_C": 29.59,
+      "humidity_percent": 79.09
+    },
+    {
+      "meals_served": 336,
+      "food_waste_kg": 42.59,
+      "temperature_C": 14.64,
+      "humidity_percent": 74.25
+    },
+    {
+      "meals_served": 411,
+      "food_waste_kg": 46.2,
+      "temperature_C": 31.93,
+      "humidity_percent": 68.16
+    },
+    {
+      "meals_served": 260,
+      "food_waste_kg": 30.58,
+      "temperature_C": 18.21,
+      "humidity_percent": 86.95
+    },
+    {
+      "meals_served": 229,
+      "food_waste_kg": 45.31,
+      "temperature_C": 26.73,
+      "humidity_percent": 75.71
+    },
+    {
+      "meals_served": 108,
+      "food_waste_kg": 21.39,
+      "temperature_C": 27.01,
+      "humidity_percent": 56.71
+    },
+    {
+      "meals_served": 356,
+      "food_waste_kg": 50.39,
+      "temperature_C": 60.0,
+      "humidity_percent": 80.64
+    },
+    {
+      "meals_served": 287,
+      "food_waste_kg": 22.33,
+      "temperature_C": 15.64,
+      "humidity_percent": 71.67
+    },
+    {
+      "meals_served": 489,
+      "food_waste_kg": 60.2,
+      "temperature_C": 18.02,
+      "humidity_percent": 73.81
+    },
+    {
+      "meals_served": 373,
+      "food_waste_kg": 53.95,
+      "temperature_C": 21.71,
+      "humidity_percent": 88.37
+    },
+    {
+      "meals_served": 214,
+      "food_waste_kg": 60.76,
+      "temperature_C": 34.1,
+      "humidity_percent": 67.18
+    },
+    {
+      "meals_served": 420,
+      "food_waste_kg": 40.89,
+      "temperature_C": 60.0,
+      "humidity_percent": 73.19
+    },
+    {
+      "meals_served": 295,
+      "food_waste_kg": 48.28,
+      "temperature_C": 20.46,
+      "humidity_percent": 48.91
+    },
+    {
+      "meals_served": 120,
+      "food_waste_kg": 29.37,
+      "temperature_C": 23.89,
+      "humidity_percent": 45.24
+    },
+    {
+      "meals_served": 182,
+      "food_waste_kg": 30.49,
+      "temperature_C": 11.43,
+      "humidity_percent": 87.69
+    },
+    {
+      "meals_served": 153,
+      "food_waste_kg": 23.56,
+      "temperature_C": 21.76,
+      "humidity_percent": 82.96
+    },
+    {
+      "meals_served": 291,
+      "food_waste_kg": 55.47,
+      "temperature_C": 25.05,
+      "humidity_percent": 46.14
+    },
+    {
+      "meals_served": 317,
+      "food_waste_kg": 46.37,
+      "temperature_C": 24.7,
+      "humidity_percent": 61.03
+    },
+    {
+      "meals_served": 194,
+      "food_waste_kg": 10.82,
+      "temperature_C": 13.08,
+      "humidity_percent": 34.14
+    },
+    {
+      "meals_served": 279,
+      "food_waste_kg": 32.46,
+      "temperature_C": 20.33,
+      "humidity_percent": 53.24
+    },
+    {
+      "meals_served": 454,
+      "food_waste_kg": 28.61,
+      "temperature_C": 12.55,
+      "humidity_percent": 62.81
+    },
+    {
+      "meals_served": 151,
+      "food_waste_kg": 51.29,
+      "temperature_C": 26.48,
+      "humidity_percent": 42.84
+    },
+    {
+      "meals_served": 212,
+      "food_waste_kg": 23.81,
+      "temperature_C": 18.08,
+      "humidity_percent": 65.69
+    },
+    {
+      "meals_served": 147,
+      "food_waste_kg": 27.76,
+      "temperature_C": 23.36,
+      "humidity_percent": 58.18
+    },
+    {
+      "meals_served": 490,
+      "food_waste_kg": 66.91,
+      "temperature_C": 17.81,
+      "humidity_percent": 32.02
+    },
+    {
+      "meals_served": 3380,
+      "food_waste_kg": 185.69,
+      "temperature_C": 16.11,
+      "humidity_percent": 68.28
+    },
+    {
+      "meals_served": 206,
+      "food_waste_kg": 32.44,
+      "temperature_C": 15.72,
+      "humidity_percent": 74.28
+    },
+    {
+      "meals_served": 363,
+      "food_waste_kg": 37.71,
+      "temperature_C": 10.78,
+      "humidity_percent": 34.1
+    },
+    {
+      "meals_served": 152,
+      "food_waste_kg": 30.18,
+      "temperature_C": -10.0,
+      "humidity_percent": 82.11
+    },
+    {
+      "meals_served": 271,
+      "food_waste_kg": 32.7,
+      "temperature_C": 15.89,
+      "humidity_percent": 53.96
+    },
+    {
+      "meals_served": 393,
+      "food_waste_kg": 43.23,
+      "temperature_C": 27.63,
+      "humidity_percent": 80.5
+    },
+    {
+      "meals_served": 370,
+      "food_waste_kg": 61.38,
+      "temperature_C": 30.76,
+      "humidity_percent": 64.63
+    },
+    {
+      "meals_served": 173,
+      "food_waste_kg": 40.0,
+      "temperature_C": 13.13,
+      "humidity_percent": 44.75
+    },
+    {
+      "meals_served": 485,
+      "food_waste_kg": 59.27,
+      "temperature_C": 19.34,
+      "humidity_percent": 34.11
+    },
+    {
+      "meals_served": 372,
+      "food_waste_kg": 60.8,
+      "temperature_C": 30.22,
+      "humidity_percent": 63.65
+    },
+    {
+      "meals_served": 398,
+      "food_waste_kg": 39.33,
+      "temperature_C": 26.79,
+      "humidity_percent": 42.67
+    },
+    {
+      "meals_served": 211,
+      "food_waste_kg": 29.37,
+      "temperature_C": 32.05,
+      "humidity_percent": 50.01
+    },
+    {
+      "meals_served": 269,
+      "food_waste_kg": 22.43,
+      "temperature_C": 23.56,
+      "humidity_percent": 45.4
+    },
+    {
+      "meals_served": 199,
+      "food_waste_kg": 22.03,
+      "temperature_C": 26.66,
+      "humidity_percent": 82.66
+    },
+    {
+      "meals_served": 141,
+      "food_waste_kg": 34.98,
+      "temperature_C": 25.31,
+      "humidity_percent": 61.9
+    },
+    {
+      "meals_served": 430,
+      "food_waste_kg": 40.63,
+      "temperature_C": 20.4,
+      "humidity_percent": 74.99
+    },
+    {
+      "meals_served": 406,
+      "food_waste_kg": 44.62,
+      "temperature_C": 19.06,
+      "humidity_percent": 55.29
+    },
+    {
+      "meals_served": 487,
+      "food_waste_kg": 44.27,
+      "temperature_C": 24.0,
+      "humidity_percent": 56.95
+    },
+    {
+      "meals_served": 449,
+      "food_waste_kg": 55.04,
+      "temperature_C": 18.34,
+      "humidity_percent": 84.43
+    },
+    {
+      "meals_served": 415,
+      "food_waste_kg": 47.94,
+      "temperature_C": 14.46,
+      "humidity_percent": 43.16
+    },
+    {
+      "meals_served": 250,
+      "food_waste_kg": 41.6,
+      "temperature_C": 28.85,
+      "humidity_percent": 70.32
+    },
+    {
+      "meals_served": 4590,
+      "food_waste_kg": 170.35,
+      "temperature_C": 19.26,
+      "humidity_percent": 69.32
+    },
+    {
+      "meals_served": 273,
+      "food_waste_kg": 50.76,
+      "temperature_C": 33.01,
+      "humidity_percent": 84.08
+    },
+    {
+      "meals_served": 314,
+      "food_waste_kg": 46.05,
+      "temperature_C": 10.26,
+      "humidity_percent": 63.12
+    },
+    {
+      "meals_served": 366,
+      "food_waste_kg": 49.18,
+      "temperature_C": 24.14,
+      "humidity_percent": 70.26
+    },
+    {
+      "meals_served": 407,
+      "food_waste_kg": 50.64,
+      "temperature_C": 23.63,
+      "humidity_percent": 62.87
+    },
+    {
+      "meals_served": 490,
+      "food_waste_kg": 40.94,
+      "temperature_C": 13.35,
+      "humidity_percent": 80.83
+    },
+    {
+      "meals_served": 448,
+      "food_waste_kg": 53.2,
+      "temperature_C": 10.09,
+      "humidity_percent": 56.13
+    },
+    {
+      "meals_served": 483,
+      "food_waste_kg": 43.07,
+      "temperature_C": 24.91,
+      "humidity_percent": 59.49
+    },
+    {
+      "meals_served": 321,
+      "food_waste_kg": 49.19,
+      "temperature_C": 28.31,
+      "humidity_percent": 44.83
+    },
+    {
+      "meals_served": 197,
+      "food_waste_kg": 36.25,
+      "temperature_C": 23.5,
+      "humidity_percent": 40.04
+    },
+    {
+      "meals_served": 205,
+      "food_waste_kg": 22.88,
+      "temperature_C": 23.72,
+      "humidity_percent": 61.18
+    },
+    {
+      "meals_served": 369,
+      "food_waste_kg": 52.76,
+      "temperature_C": 15.09,
+      "humidity_percent": 80.29
+    },
+    {
+      "meals_served": 470,
+      "food_waste_kg": 55.98,
+      "temperature_C": 31.8,
+      "humidity_percent": 52.4
+    },
+    {
+      "meals_served": 140,
+      "food_waste_kg": 59.1,
+      "temperature_C": 26.29,
+      "humidity_percent": 84.64
+    },
+    {
+      "meals_served": 332,
+      "food_waste_kg": 48.77,
+      "temperature_C": 12.83,
+      "humidity_percent": 64.98
+    },
+    {
+      "meals_served": 364,
+      "food_waste_kg": 29.33,
+      "temperature_C": 17.46,
+      "humidity_percent": 63.55
+    },
+    {
+      "meals_served": 337,
+      "food_waste_kg": 32.97,
+      "temperature_C": 32.0,
+      "humidity_percent": 54.68
+    },
+    {
+      "meals_served": 491,
+      "food_waste_kg": 38.18,
+      "temperature_C": 32.7,
+      "humidity_percent": 88.25
+    },
+    {
+      "meals_served": 221,
+      "food_waste_kg": 43.37,
+      "temperature_C": 14.17,
+      "humidity_percent": 46.29
+    },
+    {
+      "meals_served": 403,
+      "food_waste_kg": 35.98,
+      "temperature_C": 23.71,
+      "humidity_percent": 48.15
+    },
+    {
+      "meals_served": 319,
+      "food_waste_kg": 29.39,
+      "temperature_C": 13.72,
+      "humidity_percent": 58.91
+    },
+    {
+      "meals_served": 250,
+      "food_waste_kg": 51.61,
+      "temperature_C": 13.18,
+      "humidity_percent": 32.67
+    },
+    {
+      "meals_served": 162,
+      "food_waste_kg": 42.45,
+      "temperature_C": 27.51,
+      "humidity_percent": 48.72
+    },
+    {
+      "meals_served": 321,
+      "food_waste_kg": 43.1,
+      "temperature_C": 28.12,
+      "humidity_percent": 73.79
+    },
+    {
+      "meals_served": 174,
+      "food_waste_kg": 43.2,
+      "temperature_C": 17.95,
+      "humidity_percent": 73.85
+    },
+    {
+      "meals_served": 384,
+      "food_waste_kg": 30.54,
+      "temperature_C": 20.72,
+      "humidity_percent": 74.41
+    },
+    {
+      "meals_served": 109,
+      "food_waste_kg": 29.95,
+      "temperature_C": 17.94,
+      "humidity_percent": 84.36
+    },
+    {
+      "meals_served": 172,
+      "food_waste_kg": 39.18,
+      "temperature_C": 14.22,
+      "humidity_percent": 43.75
+    },
+    {
+      "meals_served": 348,
+      "food_waste_kg": 38.96,
+      "temperature_C": 24.95,
+      "humidity_percent": 70.24
+    },
+    {
+      "meals_served": 447,
+      "food_waste_kg": 44.07,
+      "temperature_C": 34.37,
+      "humidity_percent": 86.12
+    },
+    {
+      "meals_served": 285,
+      "food_waste_kg": 42.92,
+      "temperature_C": 32.64,
+      "humidity_percent": 73.24
+    },
+    {
+      "meals_served": 2830,
+      "food_waste_kg": 205.02,
+      "temperature_C": 15.4,
+      "humidity_percent": 71.39
+    },
+    {
+      "meals_served": 373,
+      "food_waste_kg": 53.95,
+      "temperature_C": 21.34,
+      "humidity_percent": 88.37
+    },
+    {
+      "meals_served": 289,
+      "food_waste_kg": 55.4,
+      "temperature_C": 16.62,
+      "humidity_percent": 39.52
+    },
+    {
+      "meals_served": 441,
+      "food_waste_kg": 35.61,
+      "temperature_C": 30.47,
+      "humidity_percent": 63.8
+    }
+  ]
+}
